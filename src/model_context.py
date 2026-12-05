@@ -232,6 +232,7 @@ KNOWN_CONTEXT_WINDOWS = {
     'llama-3': 131072,
 
     # --- Qwen ---
+    'qwen4': 1048576,
     'qwen3': 131072,
     'qwen2.5': 131072,
     'qwen2': 32768,
